@@ -1,4 +1,4 @@
-FROM php:8.4.28-trixie
+FROM php:8.4.29-trixie
 
 ARG BUILD_DATE
 ARG VCS_REF
